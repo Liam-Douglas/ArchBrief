@@ -1,7 +1,7 @@
 {
-  "dateKey": "2026-12-26",
-  "date": "Saturday 26 December 2026",
-  "generatedAt": "2026-12-26T10:20:38.288568+11:00",
+  "dateKey": "2026-12-27",
+  "date": "Sunday 27 December 2026",
+  "generatedAt": "2026-12-27T09:38:34.359648+11:00",
   "generatedBy": "github-actions-v2",
   "vendors": [
     "aws",
@@ -34,7 +34,7 @@
     "questions": []
   },
   "aps": {
-    "lastUpdated": "Saturday 26 December 2026",
+    "lastUpdated": "Sunday 27 December 2026",
     "keyAlerts": [],
     "irapStatus": [],
     "protectiveMarkings": [],
