@@ -1,7 +1,7 @@
 {
-  "dateKey": "2027-01-01",
-  "date": "Friday 01 January 2027",
-  "generatedAt": "2027-01-01T11:04:45.422860+11:00",
+  "dateKey": "2027-01-02",
+  "date": "Saturday 02 January 2027",
+  "generatedAt": "2027-01-02T11:30:32.929127+11:00",
   "generatedBy": "github-actions-v2",
   "vendors": [
     "aws",
@@ -17,8 +17,7 @@
   "errors": [
     "digest: Claude API failed after 3 attempts",
     "aps: Claude API failed after 3 attempts",
-    "explorer: Claude API failed after 3 attempts",
-    "weekly: Claude API failed after 3 attempts"
+    "explorer: Claude API failed after 3 attempts"
   ],
   "apsChanges": [],
   "context": {
@@ -35,7 +34,7 @@
     "questions": []
   },
   "aps": {
-    "lastUpdated": "Friday 01 January 2027",
+    "lastUpdated": "Saturday 02 January 2027",
     "keyAlerts": [],
     "irapStatus": [],
     "protectiveMarkings": [],
